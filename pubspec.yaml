@@ -1,0 +1,53 @@
+name: json_pixabay_pub_app
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # iOS style icons
+  cupertino_icons: ^1.0.8
+
+  # HTTP
+  http: ^1.6.0
+
+  # GetX
+  get: ^4.7.3
+
+  # Photo View
+  photo_view: ^0.15.0
+
+  # lntl
+  intl: ^0.20.2
+
+  # Get storage
+  get_storage: ^2.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+    
+  flutter_native_splash: ^2.4.7
+
+  flutter_lints: ^6.0.0
+
+# =========================
+# Flutter Native Splash 설정
+# =========================
+flutter_native_splash:
+  color: "#ffffff"
+  image: images/daum.png
+
+  android_12:
+    color: "#ffffff"
+    image: images/daum.png
+
+flutter:
+  uses-material-design: true
